@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Josef\\Desktop\\Ny mapp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3D0DA5EA-0F5F-4A8F-9BD7-651F2F370030}|PraktisktMomentC-20250404.vcxproj|C:\\Users\\Josef\\Desktop\\Ny mapp\\TestDealership.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3D0DA5EA-0F5F-4A8F-9BD7-651F2F370030}|PraktisktMomentC-20250404.vcxproj|solutionrelative:TestDealership.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D0DA5EA-0F5F-4A8F-9BD7-651F2F370030}|PraktisktMomentC-20250404.vcxproj|C:\\Users\\Josef\\Desktop\\Ny mapp\\Dealership.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3D0DA5EA-0F5F-4A8F-9BD7-651F2F370030}|PraktisktMomentC-20250404.vcxproj|solutionrelative:Dealership.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D0DA5EA-0F5F-4A8F-9BD7-651F2F370030}|PraktisktMomentC-20250404.vcxproj|C:\\Users\\Josef\\Desktop\\Ny mapp\\Dealership.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3D0DA5EA-0F5F-4A8F-9BD7-651F2F370030}|PraktisktMomentC-20250404.vcxproj|solutionrelative:Dealership.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D0DA5EA-0F5F-4A8F-9BD7-651F2F370030}|PraktisktMomentC-20250404.vcxproj|C:\\Users\\Josef\\Desktop\\Ny mapp\\Vehicle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3D0DA5EA-0F5F-4A8F-9BD7-651F2F370030}|PraktisktMomentC-20250404.vcxproj|solutionrelative:Vehicle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D0DA5EA-0F5F-4A8F-9BD7-651F2F370030}|PraktisktMomentC-20250404.vcxproj|C:\\Users\\Josef\\Desktop\\Ny mapp\\TestVehicle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3D0DA5EA-0F5F-4A8F-9BD7-651F2F370030}|PraktisktMomentC-20250404.vcxproj|solutionrelative:TestVehicle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D0DA5EA-0F5F-4A8F-9BD7-651F2F370030}|PraktisktMomentC-20250404.vcxproj|C:\\Users\\Josef\\Desktop\\Ny mapp\\Car.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3D0DA5EA-0F5F-4A8F-9BD7-651F2F370030}|PraktisktMomentC-20250404.vcxproj|solutionrelative:Car.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D0DA5EA-0F5F-4A8F-9BD7-651F2F370030}|PraktisktMomentC-20250404.vcxproj|C:\\Users\\Josef\\Desktop\\Ny mapp\\Car.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3D0DA5EA-0F5F-4A8F-9BD7-651F2F370030}|PraktisktMomentC-20250404.vcxproj|solutionrelative:Car.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D0DA5EA-0F5F-4A8F-9BD7-651F2F370030}|PraktisktMomentC-20250404.vcxproj|C:\\Users\\Josef\\Desktop\\Ny mapp\\Motorcycle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3D0DA5EA-0F5F-4A8F-9BD7-651F2F370030}|PraktisktMomentC-20250404.vcxproj|solutionrelative:Motorcycle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TestDealership.cpp",
+              "DocumentMoniker": "C:\\Users\\Josef\\Desktop\\Ny mapp\\TestDealership.cpp",
+              "RelativeDocumentMoniker": "TestDealership.cpp",
+              "ToolTip": "C:\\Users\\Josef\\Desktop\\Ny mapp\\TestDealership.cpp",
+              "RelativeToolTip": "TestDealership.cpp",
+              "ViewState": "AgIAAH0BAAAAAAAAAAAAAIoBAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-06T19:00:22.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TestVehicle.cpp",
+              "DocumentMoniker": "C:\\Users\\Josef\\Desktop\\Ny mapp\\TestVehicle.cpp",
+              "RelativeDocumentMoniker": "TestVehicle.cpp",
+              "ToolTip": "C:\\Users\\Josef\\Desktop\\Ny mapp\\TestVehicle.cpp",
+              "RelativeToolTip": "TestVehicle.cpp",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAFkBAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-06T18:59:55.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Car.cpp",
+              "DocumentMoniker": "C:\\Users\\Josef\\Desktop\\Ny mapp\\Car.cpp",
+              "RelativeDocumentMoniker": "Car.cpp",
+              "ToolTip": "C:\\Users\\Josef\\Desktop\\Ny mapp\\Car.cpp",
+              "RelativeToolTip": "Car.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-06T18:37:22.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Motorcycle.h",
+              "DocumentMoniker": "C:\\Users\\Josef\\Desktop\\Ny mapp\\Motorcycle.h",
+              "RelativeDocumentMoniker": "Motorcycle.h",
+              "ToolTip": "C:\\Users\\Josef\\Desktop\\Ny mapp\\Motorcycle.h",
+              "RelativeToolTip": "Motorcycle.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-06T18:16:11.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Car.h",
+              "DocumentMoniker": "C:\\Users\\Josef\\Desktop\\Ny mapp\\Car.h",
+              "RelativeDocumentMoniker": "Car.h",
+              "ToolTip": "C:\\Users\\Josef\\Desktop\\Ny mapp\\Car.h",
+              "RelativeToolTip": "Car.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-06T18:11:42.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Vehicle.h",
+              "DocumentMoniker": "C:\\Users\\Josef\\Desktop\\Ny mapp\\Vehicle.h",
+              "RelativeDocumentMoniker": "Vehicle.h",
+              "ToolTip": "C:\\Users\\Josef\\Desktop\\Ny mapp\\Vehicle.h",
+              "RelativeToolTip": "Vehicle.h",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACMAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-06T17:44:54.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dealership.h",
+              "DocumentMoniker": "C:\\Users\\Josef\\Desktop\\Ny mapp\\Dealership.h",
+              "RelativeDocumentMoniker": "Dealership.h",
+              "ToolTip": "C:\\Users\\Josef\\Desktop\\Ny mapp\\Dealership.h",
+              "RelativeToolTip": "Dealership.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-06T17:44:39.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dealership.cpp",
+              "DocumentMoniker": "C:\\Users\\Josef\\Desktop\\Ny mapp\\Dealership.cpp",
+              "RelativeDocumentMoniker": "Dealership.cpp",
+              "ToolTip": "C:\\Users\\Josef\\Desktop\\Ny mapp\\Dealership.cpp",
+              "RelativeToolTip": "Dealership.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-06T17:59:39.051Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
